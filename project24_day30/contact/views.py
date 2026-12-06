@@ -15,5 +15,6 @@ def submit_contact(request):
             Contact.objects.create(name=name, message=message)
             return HttpResponse(f'Thanks you {name} for your message')
         else:
-            return HttpResponse(f'Please provide both name nad message')
+            return HttpResponse(f'Please provide both name and message')
+    return redirect('contact_form')
     

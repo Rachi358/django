@@ -1,3 +1,7 @@
 from django.contrib import admin
 
-# Register your models here.
+from .models import Contact
+
+@admin.register(Contact)
+class ContactDetails(admin.ModelAdmin):
+    list_display = ('name', 'message', 'created_at')
