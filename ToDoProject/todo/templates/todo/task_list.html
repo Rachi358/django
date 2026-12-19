@@ -14,12 +14,12 @@
         </thead>
 
         <tbody>
-            {% for task in task %}
+            {% for task in tasks %}
             <tr>
                 <td>{{task.title}}</td>
                 <td>{{task.description | linebreaksbr}}</td>
                 <td>
-                    <form action="{% url 'todo:task_toggle' task.pk %}" method="post" style="display: inline;">
+                    <form action="{% url 'todo:task_toggle_complete' task.pk %}" method="post" style="display: inline;">
                         {% csrf_token %}
                         <button type="submit" class="btn btn-sm {% if task.completed %} btn-success {% else %} btn-secondary {% endif %}">
                             {% if task.completed %} Completed {% else %} Mark {% endif %}
@@ -28,7 +28,7 @@
                 </td>
                 <td>Created: {{ task.created_at|date:'M d, Y H:i' }}</td>
                 <td>
-                    <a href="{% url 'todo:task_edit' task.pk %}" class="btn btn-sm btn-warning">Edit</a>
+                    <a href="{% url 'todo:task_update' task.pk %}" class="btn btn-sm btn-warning">Edit</a>
                     <a href="{% url 'todo:task_delete' task.pk %}" class="btn btn-sm btn-danger">Delete</a>
                 </td>
             </tr>

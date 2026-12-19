@@ -6,7 +6,8 @@
 <p>Are You Sure The Delete The Task "{{task.title}}"?</p>
 
 <form action="" method="post">
+    {% csrf_token %}
     <button type="submit" class="btn btn-danger"> Yes, Delete</button>
-    <a href="{% url 'todo/task_list.html' %}" class="btn btn-secondary">Cancel</a>
+    <a href="{% url 'todo:task_list' %}" class="btn btn-secondary">Cancel</a>
 </form>
 {% endblock %}
