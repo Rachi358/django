@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/loginview" method="get">
+        <div>
+            <label for="user">Uname</label>
+            <input type="text" name="user">
+        </div>
+
+        <div>
+            <label for="password">password</label>
+            <input type="password" name="password">
+        </div>
+
+        <div>
+            <input type="submit" value="Login">
+            <a href="/signup">New USer ?</a>
+        </div>
+    </form>
+
+    <h2>{{msg}}</h2>
+    <h2>{{name}}</h2>
+</body>
+</html>

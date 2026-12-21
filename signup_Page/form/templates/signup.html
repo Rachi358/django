@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp</title>
+</head>
+<body>
+    <form action="/createuser/" method="post" width="50%">
+        {% csrf_token %}
+
+        <div>
+            <label for="name">Name</label>
+            <input type="text" name="name" placeholder="Name">
+        </div>
+
+        <div>
+            <label for="username">Username</label>
+            <input type="text" name="uname" placeholder="Username">
+        </div>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" name="password">
+        </div>
+
+        <div>
+            <input type="submit" value="create">
+            <input type="reset" value="clear">
+        </div>
+    </form>
+</body>
+</html>
