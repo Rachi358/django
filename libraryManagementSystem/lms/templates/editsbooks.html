@@ -3,6 +3,7 @@
 {% block content %}
 
 <form action="" method="post">
+    {%csrf_token%}
     <table class="table table-bordered border-primary">
         <tr>
             <td><label for="bname" class="form-label">Book Name</label></td>
@@ -11,17 +12,17 @@
 
         <tr>
             <td><label for="aname" class="form-label">Author Name</label></td>
-            <td><input type="text" name='aname' {{b.aname}} class="form-control"></td>
+            <td><input type="text" name='aname' value="{{b.aname}}" class="form-control"></td>
         </tr>
 
         <tr>
             <td><label for="price">Price</label></td>
-            <td><input type="number" name='price' value="b.price" class="form-control"></td>
+            <td><input type="number" name='price' value="{{b.price}}" class="form-control"></td>
         </tr>
 
         <tr>
             <td><label for="copies">Copies</label></td>
-            <td><input type="number" name='copies' value="b.copies" class="form-control"></td>
+            <td><input type="number" name='copies' value="{{b.copies}}" class="form-control"></td>
         </tr>
 
         <tr>

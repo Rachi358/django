@@ -77,7 +77,7 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
         'NAME':'labrary_management_system',
-        'USERNAME':'asus',
+        'USER':'root',
         'PASSWORD':'[@rachit1]',
         'HOST':'localhost',
         'PORT': '3306',
